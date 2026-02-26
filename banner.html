@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-amber-50">
+
+    <div id="banner-container"></div>
+
+    <main class="max-w-7xl mx-auto p-8">
+        <h2 class="text-3xl font-bold">PENDAHULUAN</h2>
+        <p>Bumi adalah rumah kita...</p>
+    </main>
+
+    <script>
+        fetch('components/banner.html')
+            .then(res => res.text())
+            .then(data => document.getElementById('banner-container').innerHTML = data);
+    </script>
+
+</body>
+</html>

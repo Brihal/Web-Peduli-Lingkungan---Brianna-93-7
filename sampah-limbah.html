@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sampah & Limbah - Let Our Earth Breathe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/@alpinejs/intersect@3.x.x/dist/cdn.min.js"></script>
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-yellow-100 via-orange-50 to-amber-100 min-h-screen">
+    <nav class="relative bg-gradient-to-r from-amber-600 via-orange-500 to-red-600 shadow-2xl border-b-8 border-amber-900" x-data="{ open: false }">
+        <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-24 relative z-10">
+            <a href="index.html" class="transform hover:scale-110 transition-all focus:outline-none">
+                <div class="bg-amber-100 border-4 border-amber-900 rounded-full p-2 rotate-3 hover:rotate-0 transition-transform shadow-xl">
+                    <img src="https://images.pexels.com/photos/1072824/pexels-photo-1072824.jpeg?auto=compress&cs=tinysrgb&w=100" class="w-14 h-14 rounded-full object-cover">
+                </div>
+            </a>
+            <div class="flex items-center space-x-3">
+                <a href="index.html" class="bg-yellow-500 border-4 border-yellow-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                    HOME
+                </a>
+                <a href="profile.html" class="bg-green-500 border-4 border-green-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                    PROFILE
+                </a>
+                <div class="relative" @click.away="open = false">
+                    <button @click="open = !open" class="bg-blue-500 border-4 border-blue-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                        KASUS LINGKUNGAN
+                    </button>
+                    <div x-show="open" x-cloak class="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-amber-100 border-4 border-amber-900 rounded-2xl p-2 w-52 shadow-2xl space-y-2">
+                        <a href="deforestasi.html" class="block bg-green-500 text-white font-black p-2 rounded-xl border-2 border-green-900 hover:scale-105 transition-all text-center">🌲 Deforestasi</a>
+                        <a href="sampah-limbah.html" class="block bg-yellow-500 text-white font-black p-2 rounded-xl border-2 border-yellow-900 hover:scale-105 transition-all text-center">🗑️ Sampah</a>
+                        <a href="kerusakan-laut.html" class="block bg-blue-500 text-white font-black p-2 rounded-xl border-2 border-blue-900 hover:scale-105 transition-all text-center">🌊 Laut</a>
+                    </div>
+                </div>
+                <a href="daftar-pustaka.html" class="bg-purple-500 border-4 border-purple-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                    DAFTAR PUSTAKA
+                </a>
+                <a href="solusi.html" class="bg-pink-500 border-4 border-pink-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                    SOLUSI
+                </a>
+            </div>
+        </div>
+    </nav>
+    <div class="relative">
+        <img src="Header Sampah Limbah.png" alt="Header Sampah Limbah" class="w-full object-cover">
+        <p class="border-b-8 border-orange-950 absolute bottom-0 left-0 right-0"></p>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-12 space-y-12">
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-orange-200 border-8 border-orange-800 rounded-3xl p-8 shadow-2xl hover:rotate-1 transition-transform">
+                <img src="botol.jpg" class="w-full h-48 object-cover rounded-xl border-4 border-orange-900 mb-6">
+                <h3 class="text-2xl font-black text-orange-900 mb-4">FACTS ‼️</h3>
+                <ul class="text-lg font-bold space-y-3">
+                    <li class="bg-orange-100 p-2 rounded-lg">🥤 1 Juta botol plastik terjual TIAP MENIT.</li>
+                    <li class="bg-orange-100 p-2 rounded-lg">🌍 2 Miliar ton sampah per tahun global.</li>
+                </ul>
+            </div>
+            <div class="bg-blue-100 border-8 border-blue-800 rounded-3xl p-8 shadow-2xl hover:-rotate-1 transition-transform">
+                <img src="Pencemaran-Lingkungan-Yang-Disebabkan-Oleh-Limbah-Industri.jpg" class="w-full h-48 object-cover rounded-xl border-4 border-blue-900 mb-6">
+                <h3 class="text-2xl font-black text-blue-900 mb-4">JENIS LIMBAH</h3>
+                <ul class="text-lg font-bold space-y-3">
+                    <li class="bg-blue-100 p-2 rounded-lg">🏭 Limbah Kimia Industri</li>
+                    <li class="bg-blue-100 p-2 rounded-lg">⚡ E-Waste (Limbah Elektronik)</li>
+                </ul>
+            </div>
+        </div>
+
+        <section class="bg-orange-600 border-8 border-orange-900 rounded-3xl p-8 shadow-2xl text-white">
+            <h3 class="text-4xl font-black mb-6 uppercase text-center">🏭 SUNGAI CITARUM</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white text-gray-800 p-6 rounded-2xl border-4 border-orange-300">
+                    <p class="text-lg font-bold leading-relaxed">
+                       Sungai Citarum adalah sungai terpanjang dan terbesar di Jawa Barat, terbentang sepanjang 
+ km dari Situ Cisanti (Gunung Wayang) ke Muara Gembong, Bekasi 🫨. Sebagai urat nadi ekonomi dan pertanian bagi 30 juta orang, 
+ sungai ini pernah menjadi yang terkotor di dunia oleh karena limbah tekstil, kimia, dan domestik. Limbah beracun mencemari air, membunuh kehidupan akuatik, dan menyebabkan krisis kesehatan bagi masyarakat sekitar. 🚱
+                    </p>
+                    <div class="mt-4 bg-red-100 text-red-900 p-4 rounded-xl font-black">
+                        ⚠️ Namun, 5 Juta orang bergantung pada air ini.
+                    </div>
+                </div>
+                <img src="Sungai-Citarum.jpg" class="rounded-2xl border-4 border-white shadow-2xl">
+            </div>
+        </section>
+
+         <div x-data="{ count: 0, target: 17000 }"
+     x-intersect="setInterval(() => { if(count < target) count += 80 }, 30)"
+     class="bg-blue-900 text-white p-6 border-4 border-blue-400 text-center my-6">
+            <p class="font-bold text-lg">Estimasi Botol Plastik Dibuang Detik Ini:</p>
+            <h4 class="text-5xl font-black text-yellow-400" x-text="count.toLocaleString() + ' +'">
+            </h4>
+        </div>
+
+        <div class="bg-red-700 border-8 border-red-950 rounded-3xl p-10 text-center text-white shadow-2xl transform scale-105">
+            <h2 class="text-4xl font-black mb-4">🚨 KODE MERAH LAUTAN 🚨</h2>
+            <p class="text-2xl font-bold">Menurut World Recource Institute, pada tahun 2050, akan lebih banyak plastik daripada ikan di lautan 🚮😥</p>
+        </div>
+    </main>
+
+    <div x-data="{ show: false }" 
+     @scroll.window="show = (window.pageYOffset > 500) ? true : false">
+    <button x-show="show" 
+            x-transition.duration.300ms
+            @click="window.scrollTo({top: 0, behavior: 'smooth'})"
+            class="fixed bottom-8 right-8 bg-orange-500 border-4 border-orange-900 p-4 rounded-full shadow-2xl hover:scale-110 transition-all z-50 text-2xl">
+        ⬆️
+    </button>
+
+</body>
+</html>

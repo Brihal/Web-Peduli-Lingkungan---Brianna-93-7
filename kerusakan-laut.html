@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerusakan Laut - Let Our Earth Breathe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-100 via-cyan-50 to-teal-100 min-h-screen focus:outline-none">
+    <nav class="relative bg-gradient-to-r from-amber-600 via-orange-500 to-red-600 shadow-2xl border-b-8 border-amber-900" x-data="{ open: false }">
+        <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-24 relative z-10">
+            <a href="index.html" class="transform hover:scale-110 transition-all focus:outline-none">
+                <div class="bg-amber-100 border-4 border-amber-900 rounded-full p-2 rotate-3 hover:rotate-0 transition-transform shadow-xl">
+                    <img src="https://images.pexels.com/photos/1072824/pexels-photo-1072824.jpeg?auto=compress&cs=tinysrgb&w=100" class="w-14 h-14 rounded-full object-cover">
+                </div>
+            </a>
+            <div class="flex items-center space-x-3">
+                <a href="index.html" class="bg-yellow-500 border-4 border-yellow-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                    HOME
+                </a>
+                <a href="profile.html" class="bg-green-500 border-4 border-green-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                    PROFILE
+                </a>
+                <div class="relative" @click.away="open = false">
+                    <button @click="open = !open" class="bg-blue-500 border-4 border-blue-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                        KASUS LINGKUNGAN
+                    </button>
+                    <div x-show="open" x-cloak class="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-amber-100 border-4 border-amber-900 rounded-2xl p-2 w-52 shadow-2xl space-y-2">
+                        <a href="deforestasi.html" class="block bg-green-500 text-white font-black p-2 rounded-xl border-2 border-green-900 hover:scale-105 transition-all text-center">🌲 Deforestasi</a>
+                        <a href="sampah-limbah.html" class="block bg-yellow-500 text-white font-black p-2 rounded-xl border-2 border-yellow-900 hover:scale-105 transition-all text-center">🗑️ Sampah</a>
+                        <a href="kerusakan-laut.html" class="block bg-blue-500 text-white font-black p-2 rounded-xl border-2 border-blue-900 hover:scale-105 transition-all text-center">🌊 Laut</a>
+                    </div>
+                </div>
+                <a href="daftar-pustaka.html" class="bg-purple-500 border-4 border-purple-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                    DAFTAR PUSTAKA
+                </a>
+                <a href="solusi.html" class="bg-pink-500 border-4 border-pink-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                    SOLUSI
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="relative">
+        <img src="Header Kerusakan Laut.png" alt="Header Kerusakan Laut" class="w-full object-cover">
+        <p class="border-b-8 border-blue-950 absolute bottom-0 left-0 right-0"></p>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-12 space-y-12">
+        <div class="bg-white border-8 border-blue-900 rounded-3xl p-8 shadow-2xl">
+            <p class="text-2xl font-bold text-blue-900 leading-relaxed italic">
+                "Lautan yang menutupi 71% permukaan Bumi sedang dalam krisis!"
+            </p>
+            <div class="grid md:grid-cols-2 gap-8 mt-8">
+                <div class="bg-teal-50 border-4 border-teal-600 rounded-2xl p-6 shadow-xl">
+                    <img src="https://images.pexels.com/photos/1001682/pexels-photo-1001682.jpeg?auto=compress&cs=tinysrgb&w=600" class="w-full h-48 object-cover rounded-xl border-4 border-teal-700 mb-4 shadow-lg">
+                    <h4 class="text-xl font-black text-teal-900">PENTINGNYA TERUMBU KARANG</h4>
+                    <ul class="font-bold space-y-2 text-teal-800">
+                        <li>🐠 Rumah bagi 25% spesies laut</li>
+                        <li>🏝️ Proteksi alami dari tsunami</li>
+                    </ul>
+                </div>
+                <div class="bg-red-50 border-4 border-red-600 rounded-2xl p-6 shadow-xl">
+                    <img src="https://images.pexels.com/photos/2765872/pexels-photo-2765872.jpeg?auto=compress&cs=tinysrgb&w=600" class="w-full h-48 object-cover rounded-xl border-4 border-red-700 mb-4 shadow-lg">
+                    <h4 class="text-xl font-black text-red-900">FAKTA MENGKHAWATIRKAN</h4>
+                    <ul class="font-bold space-y-2 text-red-800">
+                        <li>💀 50% terumbu karang sudah mati</li>
+                        <li>🌡️ Bleaching meningkat 5x lipat</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <section class="bg-gradient-to-br from-red-100 to-orange-100 border-8 border-red-800 rounded-3xl p-8 shadow-2xl">
+            <h3 class="text-4xl font-black text-red-900 mb-6 uppercase">💣 BOM IKAN & SIANIDA DI RAJA AMPAT</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <img src="https://images.pexels.com/photos/3601425/pexels-photo-3601425.jpeg?auto=compress&cs=tinysrgb&w=600" class="rounded-2xl border-4 border-orange-700 shadow-2xl">
+                <div class="bg-white/50 p-6 rounded-2xl border-4 border-red-400">
+                    <p class="text-lg font-bold text-gray-800 mb-4">Penggunaan bom ikan dan sianida di Raja Ampat menyebabkan kerusakan permanen pada terumbu karang, 
+                        mematikan benih ikan, dan mencemari ekosistem laut.  Bom ikan menghancurkan struktur karang yang membutuhkan waktu ratusan tahun untuk tumbuh, 
+                        sementara sianida memutihkan dan membunuh karang. 💀 Limbah dari aktivitas tersebut, termasuk sianida, mencemari air dan masuk ke rantai makanan, berisiko bagi ikan dan manusia. 🚮</p>
+                    <div class="bg-red-600 text-white p-4 rounded-xl font-black text-center shadow-lg">
+                        ⚠️ BUTUH 100+ TAHUN UNTUK PULIH
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div class="bg-blue-600 border-8 border-blue-900 rounded-3xl p-10 shadow-2xl text-center text-white">
+            <h2 class="text-4xl font-black mb-8">🌊 Cara Menghindari Pencemaran Laut?</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white text-blue-900 p-6 rounded-2xl border-4 border-blue-300 font-bold hover:scale-110 transition-all">🏖️ Aksi Bersih Pantai</div>
+                <div class="bg-white text-blue-900 p-6 rounded-2xl border-4 border-blue-300 font-bold hover:scale-110 transition-all">♻️ Kurangi Plastik</div>
+                <div class="bg-white text-blue-900 p-6 rounded-2xl border-4 border-blue-300 font-bold hover:scale-110 transition-all">🤿 Ikuti Aturan Ekowisata</div>
+            </div>
+        </div>
+    </main>
+
+<div x-data="{ show: false }" 
+     @scroll.window="show = (window.pageYOffset > 500) ? true : false">
+    <button x-show="show" 
+            x-transition.duration.300ms
+            @click="window.scrollTo({top: 0, behavior: 'smooth'})"
+            class="fixed bottom-8 right-8 bg-orange-500 border-4 border-orange-900 p-4 rounded-full shadow-2xl hover:scale-110 transition-all z-50 text-2xl">
+        ⬆️
+    </button>
+
+</body>
+</html>

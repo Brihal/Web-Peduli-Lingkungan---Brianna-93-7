@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save Our Earth - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+   <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+
+       
+        .dot-pattern {
+            position: relative; 
+            overflow: hidden;   
+        }
+        .dot-pattern::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.4) 2px, transparent 2px);
+            background-size: 20px 20px;
+            pointer-events: none;
+            z-index: 0; 
+        }
+        
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-amber-100 via-orange-50 to-yellow-100">
+
+    <nav class="relative bg-gradient-to-r from-amber-600 via-orange-500 to-red-600 shadow-2xl border-b-8 border-amber-900" x-data="{ open: false }">
+        <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-24 relative z-10">
+            <a href="index.html" class="transform hover:scale-110 transition-all focus:outline-none">
+                <div class="bg-amber-100 border-4 border-amber-900 rounded-full p-2 rotate-3 hover:rotate-0 transition-transform shadow-xl">
+                    <img src="https://images.pexels.com/photos/1072824/pexels-photo-1072824.jpeg?auto=compress&cs=tinysrgb&w=100" class="w-14 h-14 rounded-full object-cover">
+                </div>
+            </a>
+            <div class="flex items-center space-x-3">
+                <a href="index.html" class="bg-yellow-500 border-4 border-yellow-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                    HOME
+                </a>
+                <a href="profile.html" class="bg-green-500 border-4 border-green-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                    PROFILE
+                </a>
+                <div class="relative" @click.away="open = false">
+                    <button @click="open = !open" class="bg-blue-500 border-4 border-blue-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                        KASUS LINGKUNGAN
+                    </button>
+                    <div x-show="open" x-cloak class="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-amber-100 border-4 border-amber-900 rounded-2xl p-2 w-52 shadow-2xl space-y-2">
+                        <a href="deforestasi.html" class="block bg-green-500 text-white font-black p-2 rounded-xl border-2 border-green-900 hover:scale-105 transition-all text-center">🌲 Deforestasi</a>
+                        <a href="sampah-limbah.html" class="block bg-yellow-500 text-white font-black p-2 rounded-xl border-2 border-yellow-900 hover:scale-105 transition-all text-center">🗑️ Sampah</a>
+                        <a href="kerusakan-laut.html" class="block bg-blue-500 text-white font-black p-2 rounded-xl border-2 border-blue-900 hover:scale-105 transition-all text-center">🌊 Laut</a>
+                    </div>
+                </div>
+                <a href="daftar-pustaka.html" class="bg-purple-500 border-4 border-purple-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                    DAFTAR PUSTAKA
+                </a>
+                <a href="solusi.html" class="bg-pink-500 border-4 border-pink-900 p-3 rounded-xl shadow-lg hover:scale-110 transition-all text-white font-black">
+                    SOLUSI
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    
+    <div class="dot-pattern bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 border-b-8 border-emerald-900 py-16 text-center lg:text-left shadow-2xl">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col lg:flex-row items-center gap-8">
+            <div class="flex-1">
+                <div class="inline-block bg-yellow-400 border-4 border-yellow-900 rounded-full px-6 py-2 mb-6 transform -rotate-2 font-black text-sm text-yellow-900"> 🌿Web Peduli Lingkungan Brianna 93/7💖</div>
+                <h1 class="text-5xl md:text-7xl font-black text-white mb-6 drop-shadow-2xl">
+                    <span class="bg-amber-900 px-6 py-2 rounded-2xl border-4 border-amber-700 inline-block rotate-1 hover:scale-110 transition-transform">LET OUR EARTH BREATHE 🌍🍃</span>
+                </h1>
+                <p class="text-2xl text-amber-100 font-bold bg-emerald-900 bg-opacity-100 border-4 border-emerald-900 rounded-2xl px-6 py-4 inline-block shadow-xl">Bersama Selamatkan Bumi Kita!</p>
+            </div>
+            <img src="https://images.pexels.com/photos/1072824/pexels-photo-1072824.jpeg?auto=compress&cs=tinysrgb&w=600" class="w-80 h-64 border-8 border-amber-900 rounded-3xl object-cover transform -rotate-2 shadow-2xl">
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto px-4 py-12">
+        <div class="bg-gradient-to-br from-green-100 to-emerald-100 border-8 border-amber-900 rounded-3xl p-8 shadow-2xl mb-8 transform hover:scale-[1.02] transition-all relative overflow-hidden reveal">
+            <div class="flex items-center gap-4 mb-6">
+                <div class="bg-gradient-to-br from-yellow-400 to-orange-500 border-4 border-amber-900 rounded-2xl p-4 shadow-xl rotate-3 text-3xl">🌍</div>
+                <h2 class="text-3xl md:text-4xl font-black text-amber-900 bg-yellow-300 border-4 border-yellow-600 px-6 py-3 rounded-2xl transform -rotate-1 shadow-xl">PENDAHULUAN</h2>
+            </div>
+            <div class="bg-white/70 rounded-2xl p-6 border-4 border-amber-300 font-semibold text-lg leading-relaxed">
+                <p class="mb-6">Bumi adalah rumah kita satu-satunya. Planet biru yang indah ini telah memberikan kehidupan kepada miliaran makhluk selama jutaan tahun. Namun, dalam beberapa dekade terakhir, aktivitas manusia telah menyebabkan kerusakan yang sangat mengkhawatirkan.</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-gradient-to-br from-red-100 to-orange-100 border-4 border-red-600 rounded-2xl p-4 shadow-xl hover:rotate-1 transition-all">
+                        <img src="_Join the Fight_ World Clean Up Day and Responsible Consumption_ 🌎💚.jpg" class="w-full h-40 object-cover rounded-xl border-4 border-red-700 mb-2 shadow-lg">
+                        <h3 class="font-black text-red-900">KRISIS LINGKUNGAN 😩</h3>
+                        <p class="text-sm">Deforestasi, polusi sampah, dan kerusakan laut mengancam keberlangsungan hidup semua makhluk di Bumi.</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-blue-100 to-cyan-100 border-4 border-blue-600 rounded-2xl p-4 shadow-xl hover:-rotate-1 transition-all">
+                        <img src="coastal clean up.jpg" class="w-full h-40 object-cover rounded-xl border-4 border-blue-700 mb-2 shadow-lg">
+                        <h3 class="font-black text-blue-900">MASIH ADA HARAPAN 🌬️</h3>
+                        <p class="text-sm">Dengan tindakan nyata dan kesadaran bersama, kita dapat menyelamatkan Bumi dan mewariskannya kepada generasi mendatang.</p>
+                    </div>
+                         </div>
+                        <p class="mb-6">Website ini hadir untuk memberikan pemahaman mendalam tentang tiga krisis lingkungan utama yang sedang kita hadapi: 
+                            <span style="color: rgb(117, 75, 41);"> Deforestasi, Sampah & Limbah Industri, dan Kerusakan Terumbu Karang & Laut.</span></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-yellow-100 border-8 border-yellow-900 rounded-3xl p-8 shadow-2xl mb-8 transform hover:scale-[1.02] transition-all relative overflow-hidden">
+
+            <div class="flex items-center gap-4 mb-6">
+                <div class="bg-gradient-to-br from-yellow-400 to-orange-500 border-4 border-amber-900 rounded-2xl p-4 shadow-xl rotate-3 text-3xl">💖</div>
+                <h2 class="text-3xl md:text-4xl font-black text-amber-900 bg-yellow-300 border-4 border-yellow-600 px-6 py-3 rounded-2xl transform -rotate-3 shadow-xl">MENGAPA PENTING UNTUK MERAWAT BUMI?</h2>
+            </div>
+
+                <div class="grid grid-cols-1 gap-6">
+                    <div class="bg-green-100 border-4 border-green-600 rounded-2xl p-4 shadow-xl hover:rotate-1 transition-all reveal">
+                        <h3 class="font-black text-green-900">🏡 RUMAH KITA HANYA SATU Bumi adalah satu satu nya rumah kita, Bumi adalah satu-satunya planet yang dapat kita tinggali. Tidak ada planet B! Setiap kerusakan yang kita buat, akan berdampak langsung pada kehidupan kita dan generasi mendatang.</h3>
+                
+                    </div>
+
+                <div class="bg-blue-100 border-4 border-blue-600 rounded-2xl p-4 shadow-xl hover:rotate-1 transition-all reveal">
+                        <h3 class="font-black text-blue-900">👶 WARISAN UNTUK ANAK CUCU Setiap tindakan kita hari ini menentukan masa depan anak cucu kita. Apakah mereka akan mewarisi Bumi yang indah atau planet yang rusak?</h3>
+                
+                    </div>
+
+                    <div class="bg-purple-100 border-4 border-purple-600 rounded-2xl p-4 shadow-xl hover:-rotate-1 transition-all reveal">
+            
+                        <h3 class="font-black text-purple-900">💧 SUMBER KEHIDUPAN Bumi menyediakan udara yang kita hirup, air yang kita minum, dan makanan yang kita konsumsi. Tanpa ekosistem yang sehat, semua itu akan terancam.</h3>
+
+                    </div>
+
+                                     <div class="bg-orange-100 border-4 border-orange-600 rounded-2xl p-4 shadow-xl hover:-rotate-1 transition-all reveal">
+            
+                        <h3 class="font-black text-orange-900">🦁 KEANEKARAGAMAN HAYATI
+                        Jutaan spesies bergantung pada ekosistem Bumi. Kepunahan massal yang kita saksikan sekarang adalah akibat dari kerusakan lingkungan yang kita sebabkan.</h3>
+
+                    </div>
+
+                   
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-gradient-to-br from-red-600 via-orange-600 to-yellow-600 border-8 border-red-900 rounded-3xl p-10 shadow-2xl text-center">
+            <h2 class="text-4xl font-black text-white mb-8 drop-shadow-2xl">🔥 TIGA ANCAMAN TERBESAR BUMI 🔥</h2>
+            <div class="grid md:grid-cols-3 gap-6 font-black">
+                <a href="deforestasi.html" class="bg-green-500 border-6 border-green-900 rounded-2xl p-4 transform hover:scale-110 transition-all text-white shadow-xl reveal">
+                    <div class="text-4xl mb-2">🌲</div>
+                     <img src="650eb54d26ec9.jpg" class="w-full h-40 object-cover rounded-xl border-4 border-green-700 mb-2 shadow-lg">
+                    <div class="text-4xl mb-2">DEFORESTASI</div> 
+                </a>
+                 <a href="sampah-limbah.html" class="bg-yellow-500 border-6 border-yellow-900 rounded-2xl p-4 transform hover:scale-110 transition-all text-white shadow-xl reveal">
+                    <div class="text-4xl mb-2">🗑️</div>
+                     <img src="images.jpg" class="w-full h-40 object-cover rounded-xl border-4 border-yellow-700 mb-2 shadow-lg">
+                    <div class="text-4xl mb-2">SAMPAH LIMBAH</div> 
+                </a>
+                 <a href="kerusakan-laut.html" class="bg-blue-500 border-6 border-blue-900 rounded-2xl p-4 transform hover:scale-110 transition-all text-white shadow-xl reveal">
+                    <div class="text-4xl mb-2">🌊</div>
+                     <img src="1.webp" class="w-full h-40 object-cover rounded-xl border-4 border-blue-700 mb-2 shadow-lg">
+                    <div class="text-4xl mb-2">KERUSAKAN LAUT</div> 
+                </a>
+            </div>
+        </div>
+
+        <div class="my-8"></div>
+
+
+
+        <div x-data="{ 
+        tips: [
+        'Matikan lampu saat keluar ruangan! 💡',
+        'Bawa botol minum sendiri (Tumblr)! 🥤',
+        'Gunakan transportasi umum atau sepeda! 🚲',
+        'Kurangi penggunaan plastik sekali pakai! 🛍️',
+        'Tanam satu pohon di halaman rumah! 🌱'
+        ],
+        currentTip: 'Klik tombol di bawah untuk tips hari ini!'
+        }" class="bg-green-200 border-8 border-emerald-900 rounded-3xl p-8 shadow-2xl mb-8 text-center">
+        <h3 class="text-2xl font-black text-emerald-900 mb-4">AKSI NYATA HARI INI ✨</h3>
+        <p class="text-xl font-bold text-emerald-700 mb-6" x-text="currentTip"></p>
+        <button @click="currentTip = tips[Math.floor(Math.random() * tips.length)]" 
+            class="bg-emerald-500 hover:bg-emerald-600 text-white font-black py-3 px-8 rounded-2xl border-4 border-emerald-900 shadow-[0_4px_0_0_rgba(6,78,59,1)] active:shadow-none active:translate-y-1 transition-all">
+        TIPS ACAK! 🌿
+    </button>
+</div>
+
+    </main>
+   
+<script>
+   
+    const currentPage = window.location.pathname.split("/").pop() || "index.html";
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {
+        if(link.getAttribute('href') === currentPage) {
+            link.classList.add('ring-4', 'ring-white'); 
+        }
+    });
+
+   
+    const revealElements = document.querySelectorAll(".reveal");
+
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("active");
+            }
+        });
+    }, { threshold: 0.1 }); 
+
+    revealElements.forEach(el => revealObserver.observe(el));
+</script>
+
+<div x-data="{ show: false }" 
+     @scroll.window="show = (window.pageYOffset > 500) ? true : false">
+    <button x-show="show" 
+            x-transition.duration.300ms
+            @click="window.scrollTo({top: 0, behavior: 'smooth'})"
+            class="fixed bottom-8 right-8 bg-orange-500 border-4 border-orange-900 p-4 rounded-full shadow-2xl hover:scale-110 transition-all z-50 text-2xl">
+        ⬆️
+    </button>
+</div>
+
+</body>
+</html>
